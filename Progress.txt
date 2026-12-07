@@ -1,0 +1,1 @@
+- Did not implement a semantic chunker. only implemented a Recursvie character based chunking
